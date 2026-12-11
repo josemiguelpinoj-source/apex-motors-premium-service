@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>Inventario BD</title>
+</head>
+<body>
+    <header>
+        <p>Encabezado: esto está en base.html</p>
+        <nav>
+            <a href="{% url 'lista' %}">Lista</a>
+            <a href="{% url 'crear' %}">Crear dato</a>
+        </nav>
+       
+    </header>
+    <main>
+        {% block contenido %}{% endblock %}
+    </main>
+    <footer>
+        <p>Pie de página: esto está en base.html</p>
+    </footer>
+</body>
+</html>

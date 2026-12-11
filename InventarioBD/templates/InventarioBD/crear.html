@@ -1,0 +1,23 @@
+{% extends "InventarioBD/base.html" %}
+
+{% block contenido %}
+<h1>Crear dato</h1>
+<p>Esto está en crear.html. C · Crear: al presionar «Guardar», se agrega una fila a la tabla InventarioBD_dato.</p>
+
+<form method="post">
+    {% csrf_token %}
+    <p>
+        Nombre:
+        <input type="text" name="nombre" required>
+    </p>
+    <p>
+        Valor:
+        <input type="number" name="valor" required>
+    </p>
+    <p>
+        stock:
+        <input type="number" name="stock" required>
+    </p>
+    <button type="submit">Guardar</button>
+</form>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "InventarioBD/base.html" %}
+
+{% block contenido %}
+<h1>Editar {{ dato.nombre }}</h1>
+<p>Esto está en editar.html. U · Actualizar: al presionar «Guardar cambios», se modifica la fila {{ dato.id }} de la tabla.</p>
+
+<form method="post">
+    {% csrf_token %}
+    <p>
+        Nombre:
+        <input type="text" name="nombre" value="{{ dato.nombre }}" required>
+    </p>
+    <p>
+        Valor:
+        <input type="number" name="valor" value="{{ dato.valor }}" required>
+    </p>
+    <p>
+        stock:
+        <input type="number" name="stock" value="{{ dato.stock }}" required>
+    </p>
+    <p>
+        <input type="number" name="stock" value="{{ dato.stock }}" required>
+    </p>
+    <button type="submit">Guardar cambios</button>
+</form>
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "InventarioBD/base.html" %}
+
+{% block contenido %}
+<h1>Lista de datos</h1>
+<p>Esto está en lista.html. R · Leer: estos datos vienen de la tabla miapp_dato. Hay {{ total }} datos.</p>
+
+<table border="1" cellpadding="6">
+    <tr>
+        <th>id</th>
+        <th>nombre</th>
+        <th>valor</th>
+        <th>stock</th>
+        <th>acciones</th>
+    </tr>
+    {% for dato in datos %}
+    <tr>
+        <td>{{ dato.id }}</td>
+        <td>{{ dato.nombre }}</td>
+        <td>{{ dato.valor }}</td>
+        <td>{{ dato.stock }}</td>
+        <td>
+            <a href="{% url 'editar' dato.id %}">Editar</a>
+            <a href="{% url 'eliminar' dato.id %}">Eliminar</a>
+        </td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="6">La tabla está vacía: crea el primer dato.</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

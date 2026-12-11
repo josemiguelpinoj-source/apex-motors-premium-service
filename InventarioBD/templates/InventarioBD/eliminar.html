@@ -1,0 +1,13 @@
+{% extends "InventarioBD/base.html" %}
+
+{% block contenido %}
+<h1>Eliminar {{ dato.nombre }}</h1>
+<p>Esto está en eliminar.html. D · Eliminar: ¿seguro que quieres borrar la fila {{ dato.id }} (valor {{ dato.valor }}) de la tabla?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Sí, eliminar</button>
+</form>
+
+<p><a href="{% url 'lista' %}">No, volver a la lista</a></p>
+{% endblock %}

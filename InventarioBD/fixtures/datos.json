@@ -1,0 +1,92 @@
+[
+  {
+    "model": "InventarioBD.dato",
+    "pk": 3,
+    "fields": {
+      "nombre": "Aceite de motor",
+      "valor": 35500,
+      "stock": 8
+    }
+  },
+  {
+    "model": "InventarioBD.dato",
+    "pk": 4,
+    "fields": {
+      "nombre": "Bujia Incandecente Para Mazda BT50 2011-2020",
+      "valor": 6590,
+      "stock": 3
+    }
+  },
+  {
+    "model": "InventarioBD.dato",
+    "pk": 5,
+    "fields": {
+      "nombre": "Filtro De Aceite Para Mazda 3 2013-2025",
+      "valor": 4304,
+      "stock": 2
+    }
+  },
+  {
+    "model": "InventarioBD.dato",
+    "pk": 6,
+    "fields": {
+      "nombre": "Kit Distribución + Bomba Para Volkswagen Gol G3 2000-2009",
+      "valor": 27790,
+      "stock": 2
+    }
+  },
+  {
+    "model": "InventarioBD.dato",
+    "pk": 7,
+    "fields": {
+      "nombre": "Kit Mazas Rueda + Rod Del Para Volkswagen Gol G3 2000-2010",
+      "valor": 39590,
+      "stock": 2
+    }
+  },
+  {
+    "model": "InventarioBD.dato",
+    "pk": 8,
+    "fields": {
+      "nombre": "EJE LEVAS NRO 2",
+      "valor": 30720,
+      "stock": 3
+    }
+  },
+  {
+    "model": "InventarioBD.dato",
+    "pk": 9,
+    "fields": {
+      "nombre": "EJE LEVA SEPHIA B6 1995",
+      "valor": 46457,
+      "stock": 1
+    }
+  },
+  {
+    "model": "InventarioBD.dato",
+    "pk": 10,
+    "fields": {
+      "nombre": "ACEITE TOYOTA SN C2 5W30 4L",
+      "valor": 97514,
+      "stock": 15
+    }
+  },
+  {
+    "model": "InventarioBD.dato",
+    "pk": 11,
+    "fields": {
+      "nombre": "ACEITE 4LT API SL SINTETICO HYUNDAI",
+      "valor": 29290,
+      "stock": 23
+    }
+  },
+  {
+    "model": "InventarioBD.dato",
+    "pk": 12,
+    "fields": {
+      "nombre": "ACEITE ATF HIDRAULICO SPECIAL TYPE T-IV 1LT.",
+      "valor": 14640,
+      "stock": 5
+    }
+  }
+]
