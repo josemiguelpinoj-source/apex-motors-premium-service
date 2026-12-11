@@ -18,18 +18,7 @@ python manage.py test
 python manage.py runserver
 ```
 
-Abre `http://127.0.0.1:8000/`. El sitio funciona sin base de datos; el módulo de inventario (`/inventario/`) usa SQLite local (`db.sqlite3`). Para personalizar la configuración, define las variables `DJANGO_SECRET_KEY`, `DJANGO_DEBUG` y `DJANGO_ALLOWED_HOSTS` en el entorno antes de iniciar el servidor.
-
-## Módulo de inventario (base de datos)
-
-La app `InventarioBD` agrega un CRUD de repuestos sobre SQLite, disponible en `http://127.0.0.1:8000/inventario/` (listar, crear, editar y eliminar). Para preparar la base y cargar los 10 datos de ejemplo:
-
-```powershell
-python manage.py migrate
-python manage.py loaddata datos
-```
-
-El modelo está en `InventarioBD/models.py` (`Dato`: nombre, valor, stock), las migraciones en `InventarioBD/migrations/` y los datos de ejemplo en `InventarioBD/fixtures/datos.json`.
+Abre `http://127.0.0.1:8000/`. Este proyecto no configura ni utiliza una base de datos. Para personalizar la configuración, define las variables `DJANGO_SECRET_KEY`, `DJANGO_DEBUG` y `DJANGO_ALLOWED_HOSTS` en el entorno antes de iniciar el servidor.
 
 ## Uso de IA
 
